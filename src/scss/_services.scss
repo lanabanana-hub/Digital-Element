@@ -1,0 +1,136 @@
+@use "variables" as *;
+
+/* секция услуг */
+.h14 {
+  padding: 80px 0;
+  background: #F5F7FA;
+}
+
+.h15 {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;  
+  gap: 30px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.h16 {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center; 
+  flex-direction: column;
+  gap: 30px;
+}
+
+// правауя колонку чуть ниже сдвинул, чтобы визуально были на одном уровне
+.h16:last-child {
+  padding-top: 20px;
+}
+
+.h17 {
+  padding: 20px 0 40px;
+}
+
+.h18 {
+  font-family: "Hammersmith One", sans-serif;
+  font-size: 32px;
+  font-weight: 200;
+  color: $blue;
+  line-height: 1.3;
+  width: 300px;
+}
+
+/* карточка */
+.h19 {
+  background: $white;
+  border-radius: 12px;
+  padding: 30px 28px;
+  box-shadow: 0 2px 20px rgba(0, 0, 0, 0.04);
+  transition: transform 0.3s, box-shadow 0.3s;
+  max-width: 320px;
+  max-height: 520px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.h19:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+}
+
+.h20 {
+  width: 220px;
+  height: auto;
+  margin-bottom: 20px;
+}
+
+.h21 {
+  font-size: 16px;
+  font-weight: 600;
+  color: $dark;
+  margin-bottom: 10px;
+  line-height: 1.4;
+}
+
+.h22 {
+  font-size: 13px;
+  color: $text;
+  line-height: 1.7;
+  margin-bottom: 16px;
+}
+
+.h23 {
+  font-size: 13px;
+  font-weight: 500;
+  color: $blue-light;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  transition: gap 0.3s;
+}
+
+.h23:hover {
+  gap: 14px;
+}
+
+.h23 svg {
+  width: 18px;
+  height: 18px;
+}
+
+
+@media (max-width: 768px) {
+  .h14 {
+    padding: 60px 0;
+  }
+  .h15 {
+    flex-direction: column;
+    align-items: center;
+  }
+  .h16:last-child {
+    margin-top: 0;
+  }
+  .h17 {
+    text-align: center;
+    padding: 0 0 20px;
+  }
+  .h19 {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .h18 {
+    font-size: 26px;
+  }
+  .h19 {
+    padding: 24px 20px;
+  }
+  .h20 {
+    width: 100px;
+  }
+}

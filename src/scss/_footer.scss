@@ -1,0 +1,118 @@
+@use "variables" as *;
+
+/* подвал */
+.h41 {
+  max-width: 95%;
+  padding: 60px 0 30px;
+  background: $blue;
+  color: rgba(255, 255, 255, 0.7);
+  padding-inline: 250px;
+
+}
+
+.h42 {
+  display: flex;
+  justify-content: space-between;
+  gap: 0px;
+  margin-bottom: 40px;
+  border-top: 2px solid rgba(255, 255, 255, 0.15);
+  padding-top: 60px;
+
+}
+
+.h43 {
+  max-width: 300px;
+}
+
+.h44 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 24px;
+}
+
+.h45 {
+  font-size: 18px;
+  font-weight: 700;
+  color: $white;
+}
+
+.h46 {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.h47 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+}
+
+.h48 {
+  font-weight: 700;
+  color: $white;
+  width: 16px;
+}
+
+/* колонки навигации */
+.h49 {
+  display: flex;
+  gap: 80px;
+}
+
+.h50 {
+  font-size: 15px;
+  font-weight: 600;
+  color: $white;
+  margin-bottom: 16px;
+}
+
+.h51 {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.h52 {
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.6);
+  transition: color 0.3s;
+}
+
+.h52:hover {
+  color: $white;
+}
+
+/* копирайт */
+.h53 {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding-top: 20px;
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.4);
+}
+
+
+@media (max-width: 768px) {
+  .h41{
+      padding-inline: 0px;
+  }
+  .h42 {
+    flex-direction: column;
+    gap: 40px;
+  }
+  .h43 {
+    max-width: 100%;
+  }
+  .h49 {
+    gap: 40px;
+  }
+}
+
+@media (max-width: 480px) {
+  .h49 {
+    flex-direction: column;
+    gap: 30px;
+  }
+}

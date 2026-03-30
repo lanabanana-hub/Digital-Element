@@ -1,0 +1,109 @@
+@use "variables" as *;
+
+/* hero */
+.h5 {
+  background: $hero-bg;
+  padding: 180px 0 80px;
+  overflow: hidden;
+  min-height: 100vh;
+}
+
+.h6 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+}
+
+.h7 {
+  max-width: 480px;
+  flex-shrink: 0;
+  padding: 30px;
+}
+
+.h8 {
+  font-family: "Hammersmith One", sans-serif;
+  font-size: 40px;
+  font-weight: 700;
+  color: $dark;
+  line-height: 74px;
+  letter-spacing: 0.04em;
+  margin-bottom: 24px;
+}
+
+.h9 {
+  font-size: 16px;
+  color: $text;
+  line-height: 1.75;
+  margin-bottom: 40px;
+  max-width: 400px;
+}
+
+.h12 {
+  flex-shrink: 0;
+  width: 688px;
+  max-width: 55%;
+}
+
+.h13 {
+  width: 100%;
+  height: auto;
+}
+
+
+// адаптив
+@media (max-width: 1024px) {
+  .h5 {
+    padding: 140px 0 60px;
+    min-height: auto;
+  }
+  .h8 {
+    font-size: 48px;
+    line-height: 56px;
+  }
+  .h12 {
+    max-width: 50%;
+  }
+}
+
+@media (max-width: 768px) {
+  .h5 {
+    padding: 120px 0 60px;
+  }
+  .h6 {
+    flex-direction: column;
+    text-align: center;
+  }
+  .h7 {
+    max-width: 100%;
+  }
+  .h9 {
+    max-width: 100%;
+  }
+  .h8 {
+    font-size: 40px;
+    line-height: 48px;
+  }
+  .h12 {
+    max-width: 80%;
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 480px) {
+  .h5 {
+    padding: 100px 0 40px;
+  }
+  .h8 {
+    font-size: 32px;
+    line-height: 40px;
+    letter-spacing: 0.02em;
+  }
+  .h9 {
+    font-size: 14px;
+    margin-bottom: 28px;
+  }
+  .h12 {
+    max-width: 100%;
+  }
+}
